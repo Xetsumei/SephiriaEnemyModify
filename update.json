@@ -1,7 +1,7 @@
 {
-    "version":  "1.6.7",
-    "zip":  "https://github.com/Xetsumei/SephiriaEnemyModify/releases/download/1.6.7/EnemyModify.zip",
-    "sha256":  "d97a51e236cb2dfda0b6224dd2f4de907a8f3ae0794ef5380ff41c97110da5fb",
+    "version":  "1.6.8",
+    "zip":  "https://github.com/Xetsumei/SephiriaEnemyModify/releases/download/1.6.8/EnemyModify.zip",
+    "sha256":  "770413f0884abc99141554feb4e2aa316373e53fbe08e4d19c0e107947c63a41",
     "dllEntry":  "EnemyModify.dll",
     "libsVersion":  1,
     "notes":  ""

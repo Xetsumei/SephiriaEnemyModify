@@ -1,5 +1,10 @@
 # EnemyModify — Update history
 
+## 1.6.8 — 2026-11-29
+
+- Fixed other Workshop mods' settings buttons appearing inside the EM Options window when those mods add settings to the game's Options window.
+- Checked compatibility with Sephiria 1.1.4.
+
 ## 1.6.7 — 2026-09-17
 
 - Updated the README and patch notes to match current features, including the boss/miniboss stun and freeze immunity option, automatic update settings, and manual installation instructions.

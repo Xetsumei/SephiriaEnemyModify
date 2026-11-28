@@ -1,6 +1,6 @@
 ﻿{
   "modName": "EnemyModify",
-  "modVersion": "1.6.7",
+  "modVersion": "1.6.8",
   "modAuthor": "Xetsumei",
   "dllFile": "EnemyModify.dll",
   "entryClass": "EnemyModify.EMMod"
