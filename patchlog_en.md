@@ -1,5 +1,12 @@
 # EnemyModify — Update history
 
+## 1.6.9 — 2026-12-20
+
+- Fixed boss modifiers and the stun/freeze immunity option not applying to Meditation (Boss Rush) bosses.
+- Checked compatibility with Sephiria 1.1.5.
+- The Workshop version no longer puts `[EM]` or `[QoL+EM]` in front of the room name. The game marks modded rooms in the room list.
+- Uses the Harmony that ships with the game instead of the copy bundled with the mod. Requires Sephiria 1.1.0 or later.
+
 ## 1.6.8 — 2026-11-29
 
 - Fixed other Workshop mods' settings buttons appearing inside the EM Options window when those mods add settings to the game's Options window.

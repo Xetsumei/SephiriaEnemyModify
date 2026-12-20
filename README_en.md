@@ -1,4 +1,4 @@
-# EnemyModify 1.6.8
+# EnemyModify 1.6.9
 
 - README and patch notes are available in the GitHub repository and are not included in release ZIPs.
 
@@ -6,10 +6,10 @@
 
 A Sephiria mod for monster bans, randomizers, and elite enemy modifiers. Open EM Options in the game to configure it. QoL and DungreedEnemies are optional.
 
-## Recent changes — 1.6.8 (2026-11-29)
+## Recent changes — 1.6.9 (2026-12-20)
 
-- Fixed other Workshop mods' settings buttons appearing inside the EM Options window when those mods add settings to the game's Options window.
-- Checked compatibility with Sephiria 1.1.4.
+- Fixed boss modifiers and the stun/freeze immunity option not applying to Meditation (Boss Rush) bosses.
+- Checked compatibility with Sephiria 1.1.5.
 
 ## Features
 
